@@ -1,0 +1,8 @@
+# Имя;Пароль;Почта
+Alexander;SecretPass1;alex@example.com
+Maria;PassAdmin2024;maria.dev@corp.ru
+Ivan;SecurePass7;ivan_ivanov@yandex.ru
+Olga;OlgPass123;olga@mail.ru
+Dmitry;DmitrySuper1;dmitry@gmail.com
+Elena;ElenaP@ss;elena@corp.ru
+Sergey;Serg2024Pass;sergey@yandex.ru
