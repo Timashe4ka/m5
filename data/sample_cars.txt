@@ -1,0 +1,11 @@
+# Мощность;Модель;Год выпуска
+600;BMW M5;2021
+249;Toyota Camry;2020
+450;Porsche 911;2022
+340;Audi A6;2019
+1020;Tesla Model S;2023
+190;Honda Accord;2018
+302;Lexus ES;2021
+435;Mercedes-Benz E-Class;2020
+510;BMW M5;2019
+200;Toyota Camry;2017

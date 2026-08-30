@@ -1,0 +1,11 @@
+# Номер;Модель;Пробег
+А104ВС77;Mercedes-Benz Citaro;120000
+В512УХ99;MAN Lion's City;85000
+С033КМ50;Scania Citywide;245000
+Е781ОТ777;Volvo 7900;15000
+К222РР78;LiAZ-5292;310000
+М910ЕЕ98;MAZ-203;42000
+О555ОО77;Solaris Urbino;98000
+Р123АА199;Mercedes-Benz Citaro;180000
+Т777ТТ77;MAN Lion's City;65000
+Х999ХХ99;Volvo 7900;54000
