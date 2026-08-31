@@ -28,8 +28,8 @@ public class ConsoleMenu {
     private final FileStorageService storageService;
     private final MultithreadedCounterService counterService;
 
-    // Текущее состояние
-    private ModelType currentModelType = ModelType.BUS;
+    // Текущее состояние (по умолчанию Класс #4 - Автомобиль: Мощность, Модель, Год выпуска)
+    private ModelType currentModelType = ModelType.CAR;
     private CustomList<Object> currentList = new CustomArrayList<>();
 
     public enum ModelType {
